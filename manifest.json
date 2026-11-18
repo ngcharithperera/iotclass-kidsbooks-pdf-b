@@ -1,0 +1,305 @@
+{
+ "edition": "student, smaller, QR edition (Drive copies) with invisible link annotations over the QR codes (URL exactly as printed, e.g. HTTPS://IOTCLASS.ORG/GO/24YFMK)",
+ "books": [
+  {
+   "book": "07D",
+   "title": "Picture the Pattern",
+   "file": "07D-Picture-the-Pattern-Student-v1.0-Smaller.pdf",
+   "bytes": 16558733,
+   "pages": 41,
+   "stories": 17,
+   "story_finder_page": 6,
+   "first_storyboard_page": 7
+  },
+  {
+   "book": "07E",
+   "title": "AI Decision Helpers",
+   "file": "07E-AI-Decision-Helpers-Student-v1.0-Smaller.pdf",
+   "bytes": 12520313,
+   "pages": 31,
+   "stories": 12,
+   "story_finder_page": 6,
+   "first_storyboard_page": 7
+  },
+  {
+   "book": "07F",
+   "title": "The Digital Twin Lab",
+   "file": "07F-The-Digital-Twin-Lab-Student-v1.0-Smaller.pdf",
+   "bytes": 15581792,
+   "pages": 37,
+   "stories": 15,
+   "story_finder_page": 6,
+   "first_storyboard_page": 7
+  },
+  {
+   "book": "08A",
+   "title": "The Trust Test",
+   "file": "08A-The-Trust-Test-Student-v1.0-Smaller.pdf",
+   "bytes": 15201391,
+   "pages": 37,
+   "stories": 15,
+   "story_finder_page": 6,
+   "first_storyboard_page": 7
+  },
+  {
+   "book": "08B",
+   "title": "Safe Setup Club",
+   "file": "08B-Safe-Setup-Club-Student-v1.0-Smaller.pdf",
+   "bytes": 16237699,
+   "pages": 39,
+   "stories": 16,
+   "story_finder_page": 6,
+   "first_storyboard_page": 7
+  },
+  {
+   "book": "08C",
+   "title": "Secret Messages",
+   "file": "08C-Secret-Messages-Student-v1.0-Smaller.pdf",
+   "bytes": 15301703,
+   "pages": 37,
+   "stories": 15,
+   "story_finder_page": 6,
+   "first_storyboard_page": 7
+  },
+  {
+   "book": "08D",
+   "title": "Update Shield",
+   "file": "08D-Update-Shield-Student-v1.0-Smaller.pdf",
+   "bytes": 14751840,
+   "pages": 37,
+   "stories": 15,
+   "story_finder_page": 6,
+   "first_storyboard_page": 7
+  },
+  {
+   "book": "08E",
+   "title": "Privacy Promise",
+   "file": "08E-Privacy-Promise-Student-v1.0-Smaller.pdf",
+   "bytes": 14439680,
+   "pages": 35,
+   "stories": 14,
+   "story_finder_page": 6,
+   "first_storyboard_page": 7
+  },
+  {
+   "book": "08F",
+   "title": "Watch, Notice, Recover",
+   "file": "08F-Watch-Notice-Recover-Student-v1.0-Smaller.pdf",
+   "bytes": 15613553,
+   "pages": 39,
+   "stories": 16,
+   "story_finder_page": 6,
+   "first_storyboard_page": 7
+  },
+  {
+   "book": "08G",
+   "title": "Supply Chain Story",
+   "file": "08G-Supply-Chain-Story-Student-v1.0-Smaller.pdf",
+   "bytes": 16188155,
+   "pages": 39,
+   "stories": 16,
+   "story_finder_page": 6,
+   "first_storyboard_page": 7
+  },
+  {
+   "book": "08H",
+   "title": "Safety First Systems",
+   "file": "08H-Safety-First-Systems-Student-v1.0-Smaller.pdf",
+   "bytes": 15465110,
+   "pages": 37,
+   "stories": 15,
+   "story_finder_page": 6,
+   "first_storyboard_page": 7
+  },
+  {
+   "book": "09A",
+   "title": "Made for People",
+   "file": "09A-Made-for-People-Student-v1.0-Smaller.pdf",
+   "bytes": 14933478,
+   "pages": 39,
+   "stories": 16,
+   "story_finder_page": 6,
+   "first_storyboard_page": 7
+  },
+  {
+   "book": "09B",
+   "title": "Everyone Included",
+   "file": "09B-Everyone-Included-Student-v1.0-Smaller.pdf",
+   "bytes": 16335960,
+   "pages": 39,
+   "stories": 16,
+   "story_finder_page": 6,
+   "first_storyboard_page": 7
+  },
+  {
+   "book": "09C",
+   "title": "Alerts That Help",
+   "file": "09C-Alerts-That-Help-Student-v1.0-Smaller.pdf",
+   "bytes": 11940642,
+   "pages": 31,
+   "stories": 12,
+   "story_finder_page": 6,
+   "first_storyboard_page": 7
+  },
+  {
+   "book": "09D",
+   "title": "Fairness Check",
+   "file": "09D-Fairness-Check-Student-v1.0-Smaller.pdf",
+   "bytes": 12131607,
+   "pages": 31,
+   "stories": 12,
+   "story_finder_page": 6,
+   "first_storyboard_page": 7
+  },
+  {
+   "book": "09E",
+   "title": "Owns Smart Thing",
+   "file": "09E-Owns-Smart-Thing-Student-v1.0-Smaller.pdf",
+   "bytes": 10970462,
+   "pages": 29,
+   "stories": 11,
+   "story_finder_page": 6,
+   "first_storyboard_page": 7
+  },
+  {
+   "book": "10A",
+   "title": "Build, Test, Launch!",
+   "file": "10A-Build-Test-Launch-Student-v1.0-Smaller.pdf",
+   "bytes": 10905614,
+   "pages": 29,
+   "stories": 11,
+   "story_finder_page": 6,
+   "first_storyboard_page": 7
+  },
+  {
+   "book": "10B",
+   "title": "Testing Team",
+   "file": "10B-Testing-Team-Student-v1.0-Smaller.pdf",
+   "bytes": 14031823,
+   "pages": 37,
+   "stories": 15,
+   "story_finder_page": 6,
+   "first_storyboard_page": 7
+  },
+  {
+   "book": "10C",
+   "title": "Fix-It Logs",
+   "file": "10C-Fix-It-Logs-Student-v1.0-Smaller.pdf",
+   "bytes": 11589246,
+   "pages": 31,
+   "stories": 12,
+   "story_finder_page": 6,
+   "first_storyboard_page": 7
+  },
+  {
+   "book": "10D",
+   "title": "The Launch Day Checklist",
+   "file": "10D-The-Launch-Day-Checklist-Student-v1.0-Smaller.pdf",
+   "bytes": 23008823,
+   "pages": 55,
+   "stories": 24,
+   "story_finder_page": 6,
+   "first_storyboard_page": 7
+  },
+  {
+   "book": "10E",
+   "title": "Keep It Working",
+   "file": "10E-Keep-It-Working-Student-v1.0-Smaller.pdf",
+   "bytes": 19989403,
+   "pages": 47,
+   "stories": 20,
+   "story_finder_page": 6,
+   "first_storyboard_page": 7
+  },
+  {
+   "book": "10F",
+   "title": "Green IoT Challenge",
+   "file": "10F-Green-IoT-Challenge-Student-v1.0-Smaller.pdf",
+   "bytes": 11549123,
+   "pages": 29,
+   "stories": 11,
+   "story_finder_page": 6,
+   "first_storyboard_page": 7
+  },
+  {
+   "book": "11A",
+   "title": "The Smart Home Helpers",
+   "file": "11A-The-Smart-Home-Helpers-Student-v1.0-Smaller.pdf",
+   "bytes": 11554494,
+   "pages": 31,
+   "stories": 12,
+   "story_finder_page": 6,
+   "first_storyboard_page": 7
+  },
+  {
+   "book": "11B",
+   "title": "Health Wearables Care",
+   "file": "11B-Health-Wearables-Care-Student-v1.0-Smaller.pdf",
+   "bytes": 10946057,
+   "pages": 29,
+   "stories": 11,
+   "story_finder_page": 6,
+   "first_storyboard_page": 7
+  },
+  {
+   "book": "11C",
+   "title": "Farms Food Nature",
+   "file": "11C-Farms-Food-Nature-Student-v1.0-Smaller.pdf",
+   "bytes": 13271696,
+   "pages": 31,
+   "stories": 12,
+   "story_finder_page": 6,
+   "first_storyboard_page": 7
+  },
+  {
+   "book": "11D",
+   "title": "The City Signal Team",
+   "file": "11D-The-City-Signal-Team-Student-v1.0-Smaller.pdf",
+   "bytes": 13092699,
+   "pages": 31,
+   "stories": 12,
+   "story_finder_page": 6,
+   "first_storyboard_page": 7
+  },
+  {
+   "book": "11E",
+   "title": "Transport and Logistics",
+   "file": "11E-Transport-and-Logistics-Student-v1.0-Smaller.pdf",
+   "bytes": 12738538,
+   "pages": 31,
+   "stories": 12,
+   "story_finder_page": 6,
+   "first_storyboard_page": 7
+  },
+  {
+   "book": "11F",
+   "title": "Factories and Robots",
+   "file": "11F-Factories-and-Robots-Student-v1.0-Smaller.pdf",
+   "bytes": 12115393,
+   "pages": 31,
+   "stories": 12,
+   "story_finder_page": 6,
+   "first_storyboard_page": 7
+  },
+  {
+   "book": "11G",
+   "title": "Energy Water Utilities",
+   "file": "11G-Energy-Water-Utilities-Student-v1.0-Smaller.pdf",
+   "bytes": 12302578,
+   "pages": 31,
+   "stories": 12,
+   "story_finder_page": 6,
+   "first_storyboard_page": 7
+  },
+  {
+   "book": "11H",
+   "title": "Shared Places Services",
+   "file": "11H-Shared-Places-Services-Student-v1.0-Smaller.pdf",
+   "bytes": 13720683,
+   "pages": 33,
+   "stories": 13,
+   "story_finder_page": 6,
+   "first_storyboard_page": 7
+  }
+ ]
+}

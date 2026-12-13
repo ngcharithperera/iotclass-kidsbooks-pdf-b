@@ -1,0 +1,11 @@
+# LEDGER.tsv: every tracked path in this repo, what it is and why it stays. First matching glob wins.
+# Checked with agent-garage scripts/repo_ledger.py scan --rules LEDGER.tsv --check (must exit 0).
+glob	kind	purpose	source_or_owner	keep_rule
+/*.pdf	media	student PDFs, smaller QR edition, books 07D to 11H, served by Pages from main	iot-kids-books student editions v1.0 (Kids release pipeline)	keep: URLs are printed in book QR codes; replace only with a same-name file from a new kids release
+/manifest.json	data	machine-readable list of the PDFs (pages, stories, Story Finder page)	written with the PDFs by the Kids release pipeline	keep; update with every PDF change
+/index.html	content	Pages landing page linking each PDF and its Story Finder page	Kids release pipeline	keep
+/.nojekyll	config	tells GitHub Pages to serve files as they are	repo	keep
+/README.md	docs	what the repo is and how it fits the IoT Class ecosystem	repo	keep
+/AGENTS-NO-LFS-NO-ACTIONS.md	docs	agent rule: no Git LFS, no GitHub Actions	Garage standard	keep
+/LEDGER.tsv	docs	this ledger	Garage repo ledger	keep; every new path needs a row
+/.gitignore	config	keeps OS and editor junk out of git	repo	keep
